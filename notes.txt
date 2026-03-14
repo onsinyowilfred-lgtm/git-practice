@@ -1,3 +1,4 @@
 I intend to practice git with these
 I just created a repo commited and branched
 checking out
+I learn that repo is first created on git before if is added and committed on git
