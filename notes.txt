@@ -1,1 +1,3 @@
 I intend to practice git with these
+I just created a repo commited and branched
+checking out
